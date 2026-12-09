@@ -1,3 +1,21 @@
-I'am building a simple web app that can convert between different units of measurement. It can convert units of length, weight, volume, area, temperature, and more. The user can input a value and select the units to convert from and to. The application will then display the converted value.
+# Unit Converter
 
-It doesn't use any database for this project. There will be a simple webpage that will submit the form to the server and get the converted value back and display it on the webpage.
+A simple web application built with Python and Flask to convert between different units of measurement (length, weight, volume, area, temperature, and more).
+
+## Project Overview
+
+- **Project Reference:** https://roadmap.sh/projects/unit-converter
+- **GitHub Repository:** https://github.com/hataman1704/python_Unit_Converter
+
+## Features
+
+- Input a numerical value and select the source and target units.
+- Supports conversions across multiple measurement categories (length, weight, temperature, etc.).
+- Stateless architecture (no database required): submits form data to the server and renders the converted result directly on the webpage.
+
+## How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/hataman1704/python_Unit_Converter.git](https://github.com/hataman1704/python_Unit_Converter.git)
+   cd python_Unit_Converter
