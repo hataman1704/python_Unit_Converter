@@ -1,0 +1,3 @@
+I'am building a simple web app that can convert between different units of measurement. It can convert units of length, weight, volume, area, temperature, and more. The user can input a value and select the units to convert from and to. The application will then display the converted value.
+
+It doesn't use any database for this project. There will be a simple webpage that will submit the form to the server and get the converted value back and display it on the webpage.

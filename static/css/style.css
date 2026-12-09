@@ -1,0 +1,139 @@
+/* Insert fonts into css */
+@font-face {
+    font-family: 'Shantell sans';
+    src: url(../fonts/Shantell_Sans/ShantellSans-VariableFont_BNCE\,INFM\,SPAC\,wght.ttf);
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Shantell sans';
+    src: url(../fonts/Shantell_Sans/ShantellSans-Italic-VariableFont_BNCE\,INFM\,SPAC\,wght.ttf);
+    font-weight: 100 900;
+    font-style: italic;
+}
+/* Define global varialbe */
+:root {
+    --primary-color: #1d1d1d;
+    --background-color: #f9fafc;
+    --second-color: #4565e4;
+    --primay-font: 'Shantell sans';
+    --primay-font-style: normal;
+}
+
+/* CSS */
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+html {
+   font-size: 62.5%;
+}
+ body {
+    font-family: var(--primay-font);
+    font-size: 2rem;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+
+ }
+
+ a,
+ a:link,
+ a:visited {
+   color: var(--primary-color);
+   text-decoration: none;
+ }
+
+ .unit_converter {
+    border: 3px solid var(--primary-color);
+    border-radius: 8px;
+    padding: 2rem;
+    width: 450px;
+    height: 600px;
+ }
+
+
+
+ .active {
+    color: var(--second-color)!important;
+    text-decoration: underline!important;
+ }
+
+ .header_tabs{
+   margin-top: 2rem;
+   font-size: 2.2rem;
+   font-weight: 600;
+ }
+
+ .header_tabs a {
+   margin-right: 2rem;
+ }
+
+ .section_form {
+   margin-top: 4.5rem;
+ }
+
+ .form_group {
+    display: block;
+    margin-top: 1rem;
+ }
+
+ .form_group label {
+    display: block;
+ }
+
+ .form_group input,
+             select {
+                padding-left: 2rem;
+                width: 100%;
+                height: 4rem;
+                margin-top: 1rem;
+                font-family: var(--primay-font);
+                font-size: 2rem;
+                font-weight: 500;
+                border: solid 3px var(--primary-color);
+                border-radius: 4px;
+             }
+
+
+.btn {
+   display: inline-flex;
+   justify-content: center;
+   align-items: center;
+    margin-top: 4rem;
+    font-size: 2.4rem;
+    font-family: var(--primay-font);
+    background-color: var(--background-color);
+    width: 150px;
+    height: 50px;
+    border: solid 3px var(--primary-color);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: antiquewhite;
+}
+
+/* --------------------------------------------------------------------
+   result_display.jinja2
+*/
+.result_display h2 {
+   margin-top: 4rem;
+   font-size: 2rem;
+}
+
+.result_display h3 {
+   margin-top: 2rem;
+   font-size: 2rem;
+}
+
+.result_display .display {
+   margin-top: 1rem;
+   font-size: 4rem;
+}

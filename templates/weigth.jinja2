@@ -1,0 +1,39 @@
+{% extends "base.jinja2" %}
+
+{% block converter%}
+    <section class="section">
+            <form class="section_form" action="/weight" method="POST">
+                <div class="form_group">
+                    <label for="weight">Enter the weight to convert</label>
+                    <input type="number" id="weight" name="weight">
+                </div>
+
+                <div class="form_group">
+                    <label for="unit_from">Unit to convert from</label>
+                    <select name="unit_from" id="unit_from">
+                        <option value="tone">tone</option>
+                        <option value="kg" selected>kg</option>
+                        <option value="g">g</option>
+                        <option value="mg">mg</option>
+                        <option value="oz">oz</option>
+                        <option value="lb">lb</option>
+                    </select>
+                </div>
+
+                <div class="form_group">
+                    <label for="unit_to">Unit to convert to</label>
+                    <select name="unit_to" id="unit_to">
+                        <option value="tone">tone</option>
+                        <option value="kg">kg</option>
+                        <option value="g">g</option>
+                        <option value="mg">mg</option>
+                        <option value="oz">oz</option>
+                        <option value="lb"  selected>lb</option>
+                    </select>
+                </div>
+
+                <button class="btn">Convert</button>
+            </form>
+
+        </section>
+{% endblock %}

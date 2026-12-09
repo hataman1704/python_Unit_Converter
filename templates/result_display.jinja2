@@ -1,0 +1,20 @@
+{% extends "base.jinja2" %}
+
+{% block converter %}
+    <div class="result_display">
+        <h2>Result of your calculator</h2>
+        {% if not result or result.get("converted_unit") is none %}
+            <h3>{{ result.get("msg") if result else "No result available" }}</h3>
+        {% else %}
+            <h3 class="display">
+                <span>{{ result.get("value_to") }}</span>
+                <span>{{ result.get("unit_from") }}</span>
+                <span>=</span>
+                <span>{{ result.get("converted_unit") }}</span>
+                <span>{{ result.get("unit_to") }}</span>
+            </h3>
+        {% endif %}
+    </div>
+
+    <a href="{{ url_for('home')}}" class="btn">Reset</a>
+{% endblock %}
